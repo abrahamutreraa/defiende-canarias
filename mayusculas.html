@@ -17,7 +17,7 @@ html,body{margin:0;height:100%;background:#0B0F1C;overflow:hidden;font-family:Ar
 <script>
 // Cambiad aquí vuestros nombres:
 const NOMBRES="[Nombre persona A] · [Nombre persona B]";
-const imgs=["img-a/01.webp", "img-a/02.webp", "img-a/03.webp", "img-a/04.webp", "img-a/05.webp", "img-a/06.webp", "img-a/07.webp", "img-a/08.webp", "img-a/09.webp", "img-a/10.webp", "img-a/11.webp", "img-a/12.webp", "img-a/13.webp", "img-a/14.webp", "img-a/15.webp", "img-a/16.webp", "img-a/17.webp", "img-a/18.webp", "img-a/19.webp", "img-a/20.webp", "img-a/21.webp", "img-a/22.webp", "img-a/23.webp"];const push=[false, true, false, false, false, true, false, false, false, false, true, false, false, false, false, true, false, false, false, true, false, true, false];
+const imgs=["img-a/01.webp", "img-a/02.webp", "img-a/03.webp", "img-a/04.webp", "img-a/05.webp", "img-a/06.webp", "img-a/07.webp", "img-a/08.webp", "img-a/09.webp", "img-a/10.webp", "img-a/11.webp", "img-a/12.webp", "img-a/13.webp", "img-a/14.webp", "img-a/15.webp", "img-a/16.webp", "img-a/17.webp", "img-a/18.webp", "img-a/19.webp", "img-a/20.webp", "img-a/21.webp", "img-a/22.webp", "img-a/23.webp", "img-a/24.webp"];const push=[false, true, false, false, false, true, false, false, false, false, true, false, false, false, false, false, true, false, false, false, true, false, true, false];
 const st=document.getElementById('stage');
 const els=imgs.map(src=>{const d=document.createElement('div');d.className='slide';d.style.backgroundImage='url('+src+')';st.appendChild(d);return d});
 imgs.forEach(s=>{const i=new Image();i.src=s});
