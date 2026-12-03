@@ -16,12 +16,12 @@ html,body{margin:0;height:100%;background:#0B0F1C;overflow:hidden;font-family:Ar
 <div id="ui"><span id="n"></span> · ← → o clic para avanzar · F pantalla completa · <a href="mayusculas.html">Ver versión MAYÚSCULAS</a></div>
 <script>
 // Cambiad aquí vuestros nombres:
-const NOMBRES="[Nombre persona A] — [Nombre persona B]";
+const NOMBRES="Abraham Utrera Florido — Xavier Ruiz Palomino";
 const imgs=["img-b/01.webp", "img-b/02.webp", "img-b/03.webp", "img-b/04.webp", "img-b/05.webp", "img-b/06.webp", "img-b/07.webp", "img-b/08.webp", "img-b/09.webp", "img-b/10.webp", "img-b/11.webp", "img-b/12.webp", "img-b/13.webp", "img-b/14.webp", "img-b/15.webp", "img-b/16.webp", "img-b/17.webp", "img-b/18.webp", "img-b/19.webp", "img-b/20.webp", "img-b/21.webp", "img-b/22.webp", "img-b/23.webp", "img-b/24.webp", "img-b/25.webp", "img-b/26.webp", "img-b/27.webp", "img-b/28.webp", "img-b/29.webp"];const push=[true, false, false, true, false, true, false, false, false, false, false, true, false, false, false, false, false, false, true, false, false, false, false, true, true, false, true, false, false];
 const st=document.getElementById('stage');
 const els=imgs.map(src=>{const d=document.createElement('div');d.className='slide';d.style.backgroundImage='url('+src+')';st.appendChild(d);return d});
 imgs.forEach(s=>{const i=new Image();i.src=s});
-const nm=document.createElement('div');nm.textContent=NOMBRES;nm.style.cssText='position:absolute;left:6.67%;top:85.2%;color:#F2C230;letter-spacing:.1em;font-size:min(1.25vw,2.222vh);font-family:Inter,Arial,sans-serif';els[0].appendChild(nm);
+const nm=document.createElement('div');nm.textContent=NOMBRES;nm.style.cssText='position:absolute;left:6.67%;top:84.1%;color:#F2C230;font-weight:600;letter-spacing:.03em;font-size:min(1.667vw,2.963vh);font-family:Inter,Arial,sans-serif';els[0].appendChild(nm);
 let cur=-1;
 function go(n){if(n<0||n>=els.length||n===cur)return;const prev=cur>=0?els[cur]:null,next=els[n];
  if(push[n]&&n>cur){next.style.transition='none';next.classList.add('push-in');next.offsetHeight;next.style.transition='';next.classList.add('on');next.classList.remove('push-in');if(prev){prev.classList.add('push-out');prev.classList.remove('on');setTimeout(()=>prev.classList.remove('push-out'),650)}}
